@@ -1,5 +1,3 @@
-### Endpoints de la Aplicación NoteFusion
-
 #### 1. Registro de Usuario
 - **Endpoint:** `/api/register`
 - **Método:** POST
