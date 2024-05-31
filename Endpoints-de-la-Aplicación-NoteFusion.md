@@ -6,7 +6,8 @@
   ```json
   {
     "email": "user@example.com",
-    "password": "password123"
+    "password": "password123",
+    "name": "test"
   }
   ```
 - **Respuesta Exitosa:**
