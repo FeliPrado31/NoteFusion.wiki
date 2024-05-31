@@ -5,9 +5,9 @@
 - **Request Body:**
   ```json
   {
-    "email": "user@example.com",
-    "password": "password123",
-    "name": "test"
+    "userEmail": "user@example.com",
+    "userPassword": "password123",
+    "userName": "test"
   }
   ```
 - **Respuesta Exitosa:**
